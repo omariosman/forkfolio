@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  cvs          CV[]
+}
+
+model CV {
+  id          String       @id @default(uuid())
+  userId      String
+  title       String
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  repositories Repository[]
+  skills      Skill[]
+}
+
+model Repository {
+  id             String    @id @default(uuid())
+  cvId           String
+  url            String
+  name           String
+  fetchedAt      DateTime?
+  readmeContent  String?
+  fetchError     String?
+  cv             CV        @relation(fields: [cvId], references: [id], onDelete: Cascade)
+  skills         Skill[]
+}
+
+model Skill {
+  id           String       @id @default(uuid())
+  repositoryId String
+  cvId         String
+  name         String
+  category     SkillCategory
+  source       String
+  repository   Repository   @relation(fields: [repositoryId], references: [id], onDelete: Cascade)
+  cv           CV           @relation(fields: [cvId], references: [id], onDelete: Cascade)
+}
+
+enum SkillCategory {
+  LANGUAGE
+  FRAMEWORK
+  TOOL
+  OTHER
+}

@@ -1,50 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Forkfolio Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Code Quality
+Code MUST be clear, maintainable, and follow established conventions. All code changes MUST pass linting and formatting checks before merge. Code reviews MUST verify readability, proper error handling, and appropriate abstraction levels. Technical debt MUST be tracked and addressed systematically.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Testing Standards
+All features MUST include corresponding tests. Unit tests MUST cover core business logic with minimum 80% coverage. Integration tests MUST verify system interactions and API contracts. Tests MUST be automated and run in CI/CD pipelines. Test-driven development is RECOMMENDED for new features.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Experience Consistency
+User interfaces MUST follow consistent design patterns and interaction models. Components MUST use consistent naming, styling, and behavior conventions. Accessibility standards (WCAG 2.1 AA) MUST be met for all user-facing features. User feedback MUST be gathered and incorporated into design decisions.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance Requirements
+Applications MUST meet defined performance baselines. Response times MUST stay within specified thresholds (e.g., API <200ms p95). Resource usage (memory, CPU) MUST be monitored and optimized. Performance benchmarks MUST be established and regression-tested.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Observability
+Applications MUST provide structured logging for debugging and monitoring. Key metrics MUST be exposed for observability. Error tracking and alerting MUST be configured. Debugging capabilities MUST support production issue resolution.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Additional Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Security Requirements
+All user input MUST be validated and sanitized. Authentication and authorization MUST be properly implemented. Sensitive data MUST be encrypted at rest and in transit. Security audits MUST be conducted regularly.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Technology Standards
+Frontend MUST use TypeScript with strict type checking. Backend MUST use modern, supported language versions. Dependencies MUST be regularly updated for security patches. Architecture MUST follow established patterns appropriate for the project type.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+
+### Quality Gates
+All changes MUST pass automated tests before merge. Code review is MANDATORY for all changes. Documentation MUST be updated alongside code changes. Breaking changes MUST include migration guides.
+
+### Review Process
+Pull requests MUST have at least one reviewer. Reviewers MUST verify code quality, test coverage, and adherence to principles. Feedback MUST be addressed before merging. Feature flags RECOMMENDED for incomplete but mergeable work.
+
+### Deployment Standards
+Deployments MUST use automated pipelines. Environment parity MUST be maintained across staging and production. Rollback procedures MUST be documented and tested. Monitoring MUST be in place before deployment.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other practices. Amendments require documentation, approval, and migration plan if applicable. All PRs and reviews must verify compliance with these principles. Complexity must be justified and documented.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-05-18 | **Last Amended**: 2026-05-18
