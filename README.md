@@ -133,7 +133,7 @@ npm run lint         # Run ESLint
 
 ## Built With Vibe Coding
 
-This app was vibe coded using **[opencode](https://opencode.ai)** with **[spec-kit](https://github.com/speckit)** and a spec-driven development workflow — features were specced out first, then implemented with AI assistance.
+This app was vibe coded using **[opencode](https://opencode.ai)** with spec-kit and a **spec-driven development** workflow — features were specced out first, then implemented with AI assistance.
 
 **Models used:**
 - [Minimax](https://www.minimaxi.com) — primary coding model
