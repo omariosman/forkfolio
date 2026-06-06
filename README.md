@@ -131,6 +131,16 @@ npm run lint         # Run ESLint
 
 ---
 
+## Built With Vibe Coding
+
+This app was vibe coded using **[opencode](https://opencode.ai)** with **[spec-kit](https://github.com/speckit)** and a spec-driven development workflow — features were specced out first, then implemented with AI assistance.
+
+**Models used:**
+- [Minimax](https://www.minimaxi.com) — primary coding model
+- [DeepSeek V4](https://www.deepseek.com) — reasoning and architecture decisions
+
+---
+
 ## Limitations (v1)
 
 - Public repositories only — private repos require GitHub OAuth (planned for v2)
